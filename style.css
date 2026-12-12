@@ -1,4 +1,5 @@
 
+
 /* GENERAL SETTINGS */
 
 * {
@@ -9,7 +10,7 @@
 }
 
 body {
-    background: #c92525;
+    background: #101010;
     color: #ffffff;
     font-family: 'DM Sans', sans-serif;
 }
@@ -31,7 +32,7 @@ span {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background: #c92525;
+    background: #151515;
     border-bottom: 1px solid #292929;
     position: sticky;
     top: 0;
@@ -305,8 +306,8 @@ span {
 footer {
     text-align: center;
     padding: 45px 8%;
-    background: #191919;
-    border-top: 1px solid #191919;
+    background: #080808;
+    border-top: 1px solid #292929;
 }
 
 footer h2 {
