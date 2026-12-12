@@ -29,9 +29,10 @@ Explore a collection of premium automobiles through a modern, elegant and respon
 - `style.css`
 - `script.js`
 
-  ## Website Preview
+ ## Website Preview
 
-![LUXDRIVE Website Screenshot](./screenshots/luxdrive-homepage.png)
+<img width="585" alt="LUXDRIVE Website Screenshot" src="https://github.com/user-attachments/assets/e7b575ee-1f3d-488d-8b0a-6f775258c956" />
+)
 
 ## 👩‍💻 Developer
 
